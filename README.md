@@ -8,14 +8,6 @@
 
 I’m a master’s student at the University of Electro-Communications in Tokyo. I study how to detect several retinal diseases in a single fundus image with compact models. Before graduate school, I shipped AI features for mobile apps used by **100,000+ people**.
 
-## Selected work
-
-| Project | What I built |
-| --- | --- |
-| [CoLaRT](#colart) | I assigned one token to each label so the token count stays fixed as image resolution increases. On MuReD, the model averaged **0.708 mAP and 0.943 AUC** across three seeds. |
-| [Try Lesson Quiz](https://inuman.github.io/lesson-quiz/) | I built this to study Japanese. The [quiz engine](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js) tracks each attempt from question to feedback in one session object, independently of the interface. |
-| [PdfHighlighter](https://github.com/iNuman/PdfHighlighter) | I built an Android library around MuPDF so developers can add text selection, highlighting and editing to a PDF reader. |
-
 ---
 
 ## Research
@@ -61,9 +53,16 @@ I’m a master’s student at the University of Electro-Communications in Tokyo.
 
 Across this work I also built on-device face recognition to cut server-side processing, and prototyped local small language model inference for scheduling and team messages.
 
-**Another project**
+---
 
-- [**ScholarshipHunting**](https://github.com/iNuman/ScholarshipHunting)
+## Projects
+
+| Project | Description |
+| --- | --- |
+| [**CoLaRT**](#colart) | Can lightweight CNNs match or outperform larger models when identifying multiple retinal diseases in one image? At 384×384, CoLaRT required **67–88% fewer GFLOPs** than two C-Tran baselines. At 512×512, it averaged **0.708 mAP and 0.943 AUC** across three seeds on MuReD. |
+| [**PdfHighlighter**](https://github.com/iNuman/PdfHighlighter) | An Android library built on MuPDF that lets developers add text selection, highlighting and editing to an in-app PDF reader. |
+| [**Lesson Quiz**](https://inuman.github.io/lesson-quiz/) | A web app for practicing Japanese vocabulary and kanji. A standalone [quiz engine](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js) shuffles questions and answer choices and manages feedback independently of the interface. |
+| [**ScholarshipHunting**](https://github.com/iNuman/ScholarshipHunting) | Funded Study Hub helps students find funded master’s and PhD positions. A matching feature under development compares each opportunity’s requirements with the applicant’s education and research experience from their CV. |
 
 ---
 
