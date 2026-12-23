@@ -12,7 +12,7 @@ I’m a master’s student at the University of Electro-Communications in Tokyo.
 
 | Project | What I built |
 | --- | --- |
-| [CoLaRT](#colart) | I assigned one token to each label so the token count stays fixed as image resolution increases. On MuReD, the model averaged **0.708 mAP and 0.943 AUC** across three seeds. |
+| [CoLaRT](#colart) | **Can lightweight CNNs match or outperform larger backbones in multi-label retinal disease classification?** I built CoLaRT to test this. At 384×384, it used **67–88% fewer GFLOPs** than the two C-Tran baselines. At 512×512, it averaged **0.708 mAP and 0.943 AUC** on MuReD across three seeds. |
 | [Try Lesson Quiz](https://inuman.github.io/lesson-quiz/) | I built this to study Japanese. The [quiz engine](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js) tracks each attempt from question to feedback in one session object, independently of the interface. |
 | [PdfHighlighter](https://github.com/iNuman/PdfHighlighter) | I built an Android library around MuPDF so developers can add text selection, highlighting and editing to a PDF reader. |
 
