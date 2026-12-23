@@ -55,7 +55,7 @@ Across this work I also built on-device face recognition to cut server-side proc
 
 ---
 
-## Selected Work
+## Projects
 
 | Project | Description |
 | --- | --- |
