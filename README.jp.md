@@ -12,7 +12,7 @@
 
 | プロジェクト | 設計と成果 |
 | --- | --- |
-| [CoLaRT](#colart) | 疾患ごとにトークンを割り当て、画像の解像度が上がってもトークン数を一定に保ちます。MuReDでの3回の平均は **mAP 0.708、AUC 0.943** でした。 |
+| [CoLaRT](#colart) | **軽量なCNNで、複数の網膜疾患を分類する大規模なCNNと同等以上の性能を実現できるか。** この問いを検証するためにCoLaRTを開発しました。384×384では、C-Tranの2つの比較モデルに比べて計算量（GFLOPs）を**67〜88%削減**しました。512×512では、MuReDで乱数シードを変えて3回実験し、平均で **mAP 0.708、AUC 0.943** を得ました。 |
 | [Lesson Quiz](https://inuman.github.io/lesson-quiz/) | 日本語の学習用に作りました。[クイズの処理](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js)を画面表示から分離し、出題から回答後のフィードバックまでを一つのセッションで管理しています。 |
 | [PdfHighlighter](https://github.com/iNuman/PdfHighlighter) | MuPDFを使い、PDFの文字の選択、ハイライト、編集をAndroidアプリに組み込めるライブラリを作りました。 |
 
