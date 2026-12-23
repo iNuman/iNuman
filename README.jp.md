@@ -3,25 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:0E3B2E,100:39D353&text=Ali%20Noman&fontColor=FFFFFF&fontSize=58&fontAlignY=36&animation=fadeIn&desc=%E7%94%BB%E5%83%8F%E5%87%A6%E7%90%86%20%7C%20%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%20%7C%20MLLM%E3%83%BBVLM&descSize=18&descAlignY=58" width="100%" alt="アリ・ノマン" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:0E3B2E,100:39D353&text=Ali%20Noman&fontColor=FFFFFF&fontSize=58&fontAlignY=36&desc=%E7%94%BB%E5%83%8F%E5%87%A6%E7%90%86%20%7C%20%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%20%7C%20MLLM%E3%83%BBVLM&descSize=18&descAlignY=58" width="100%" alt="アリ・ノマン" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=500&size=17&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=620&lines=%E7%94%BB%E5%83%8F%E5%87%A6%E7%90%86%E3%81%AE%E7%A0%94%E7%A9%B6%E8%80%85;%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3;%E5%8C%BB%E7%94%A8%E7%94%BB%E5%83%8F%E3%81%AE%E8%A7%A3%E6%9E%90;%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A2%E3%83%BC%E3%83%80%E3%83%ABLLM%E3%81%A8VLM;%E5%B0%8F%E3%81%95%E3%81%AACNN%E3%81%A8Transformer;10%E4%B8%87%E4%BA%BA%E3%81%8C%E4%BD%BF%E3%81%86%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E9%96%8B%E7%99%BA" alt="タイピングアニメーション" />
-</p>
+電気通信大学の修士課程で、眼底画像から複数の網膜疾患を同時に識別する軽量モデルを研究しています。以前はモバイルエンジニアとして、10万人以上が利用するアプリにAI機能を実装しました。
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6-%E6%83%85%E5%A0%B1%E5%AD%A6_%E4%BF%AE%E5%A3%AB-161B22?style=flat-square&labelColor=0D1117&color=0E3B2E" alt="badge" />
-  <img src="https://img.shields.io/badge/MEXT-%E5%A5%A8%E5%AD%A6%E7%94%9F-161B22?style=flat-square&labelColor=0D1117&color=0E3B2E" alt="badge" />
-  <img src="https://img.shields.io/badge/IEEE_ICPRS_2027-%E6%8A%95%E7%A8%BF%E6%B8%88%E3%81%BF-161B22?style=flat-square&labelColor=0D1117&color=0E3B2E" alt="badge" />
-</p>
+## 主なプロジェクト
 
-<p align="center">
-小さくて、どこでも動く画像AIのモデルを作っています。<br>
-学習していないデータでも、正しく動くことを大切にしています。<br>
-研究の前は2年間、<b>10万人以上</b>が使うアプリにAIの機能を作りました。<br>
-モデルと製品、どちらもできます。
-</p>
+| プロジェクト | 設計と成果 |
+| --- | --- |
+| [CoLaRT](#colart) | 疾患ごとにトークンを割り当て、画像の解像度が上がってもトークン数を一定に保ちます。MuReDでの3回の平均は **mAP 0.708、AUC 0.943** でした。 |
+| [Lesson Quiz](https://inuman.github.io/lesson-quiz/) | 日本語の学習用に作りました。[クイズの処理](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js)を画面表示から分離し、出題から回答後のフィードバックまでを一つのセッションで管理しています。 |
+| [PdfHighlighter](https://github.com/iNuman/PdfHighlighter) | MuPDFを使い、PDFの文字の選択、ハイライト、編集をAndroidアプリに組み込めるライブラリを作りました。 |
 
 ---
 
@@ -70,9 +63,7 @@
 
 **自分のプロジェクト**
 
-- [**PdfHighlighter**](https://github.com/iNuman/PdfHighlighter) · PDFの文字に色をつけたり、直したりできるAndroidのライブラリ（MuPDFを使用）
 - [**ScholarshipHunting**](https://github.com/iNuman/ScholarshipHunting)
-- [**Lesson Quiz**](https://inuman.github.io/lesson-quiz/) · 日本語を勉強しながら作った、単語クイズのWebアプリ
 
 ---
 
@@ -103,14 +94,6 @@
 - **SEIKO奨学金** · ポーランドのポズナン工科大学 · 2026年
 - **ポスター発表** · 第55回 UEC International mini-Conference · 2026年
 - **<ruby>卒業論文<rt>そつぎょうろんぶん</rt></ruby>** · スマホの中のAIで、ねむけを見つけるアプリ · 2020年
-
----
-
-## GitHubの活動
-
-<p align="center">
-  <img src="https://gh-motion-card.vercel.app/api/github-motion?username=iNuman&theme=dark&shape=square&animation=glow&border_width=0&hide_rank=true&locale=ja" alt="GitHubの活動" width="100%" />
-</p>
 
 ---
 
