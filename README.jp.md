@@ -8,14 +8,6 @@
 
 電気通信大学の修士課程で、眼底画像から複数の網膜疾患を同時に識別する軽量モデルを研究しています。以前はモバイルエンジニアとして、10万人以上が利用するアプリにAI機能を実装しました。
 
-## 主なプロジェクト
-
-| プロジェクト | 設計と成果 |
-| --- | --- |
-| [CoLaRT](#colart) | **軽量なCNNで、複数の網膜疾患を分類する大規模なCNNと同等以上の性能を実現できるか。** この問いを検証するためにCoLaRTを開発しました。384×384では、C-Tranの2つの比較モデルに比べて計算量（GFLOPs）を**67〜88%削減**しました。512×512では、MuReDで乱数シードを変えて3回実験し、平均で **mAP 0.708、AUC 0.943** を得ました。 |
-| [Lesson Quiz](https://inuman.github.io/lesson-quiz/) | 日本語の学習用に作りました。[クイズの処理](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js)を画面表示から分離し、出題から回答後のフィードバックまでを一つのセッションで管理しています。 |
-| [PdfHighlighter](https://github.com/iNuman/PdfHighlighter) | MuPDFを使い、PDFの文字の選択、ハイライト、編集をAndroidアプリに組み込めるライブラリを作りました。 |
-
 ---
 
 ## 研究
@@ -61,9 +53,16 @@
 
 また、スマホの中で動く顔<ruby>認識<rt>にんしき</rt></ruby>を作り、サーバーの仕事を少なくしました。スマホの中で動く小さな言語モデルで、予定やメッセージを手伝う<ruby>試作<rt>しさく</rt></ruby>もしました。
 
-**自分のプロジェクト**
+---
 
-- [**ScholarshipHunting**](https://github.com/iNuman/ScholarshipHunting)
+## 主なプロジェクト
+
+| プロジェクト | 概要 |
+| --- | --- |
+| [**CoLaRT**](#colart) | 軽量なCNNで、大規模なCNNと同等以上の網膜疾患分類性能を得られるかを検証。384×384では、C-Tranの比較モデル2種に対して計算量を**67〜88%削減**。MuReDの512×512画像では、シードを変えた3回の平均で **mAP 0.708、AUC 0.943** を記録。 |
+| [**PdfHighlighter**](https://github.com/iNuman/PdfHighlighter) | MuPDFを使ったAndroidライブラリ。アプリ内のPDFビューアに、テキストの選択、ハイライト、編集機能を追加できます。 |
+| [**Lesson Quiz**](https://inuman.github.io/lesson-quiz/) | 日本語の語彙と漢字を練習できるWebアプリ。画面表示から独立した[クイズエンジン](https://github.com/iNuman/lesson-quiz/blob/main/js/quiz-engine.js)が出題順と選択肢の並びをランダムに変え、回答からフィードバックまでの進行を管理します。 |
+| [**ScholarshipHunting**](https://github.com/iNuman/ScholarshipHunting) | 奨学金や研究費の支援を受けられる修士・博士課程の募集情報を探すためのサービス「Funded Study Hub」。履歴書の学歴や研究経験と応募条件を照合する機能を開発中です。 |
 
 ---
 
